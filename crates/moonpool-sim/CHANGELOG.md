@@ -5,6 +5,140 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.0] - 2026-12-24
+
+### 🚀 Features
+
+- **moonpool-buggify,moonpool-sim,moonpool-journal**: A record can hold others ([#868](https://github.com/FlorentinDUBOIS/moonpool/pull/868))
+- **moonpool-sim,moonpool-buggify,moonpool-journal**: A torn batch has a price also with no record in it ([#836](https://github.com/FlorentinDUBOIS/moonpool/pull/836))
+- **moonpool-sim**: Record_damage names the records that surely read wrong ([#809](https://github.com/FlorentinDUBOIS/moonpool/pull/809))
+- **moonpool-sim**: One entry point for every simulation binary ([#802](https://github.com/FlorentinDUBOIS/moonpool/pull/802))
+- **moonpool-sim**: Run the seeds of a campaign on every core ([#798](https://github.com/FlorentinDUBOIS/moonpool/pull/798))
+- **moonpool-sim**: Several chaos windows per run with quiet gaps ([#759](https://github.com/FlorentinDUBOIS/moonpool/pull/759))
+- **moonpool-buggify**: Shard! sets and epoch, run-scoped state ([#722](https://github.com/FlorentinDUBOIS/moonpool/pull/722))
+- **moonpool-sim**: Wall-clock skew and steps under Chaos::Clocks ([#721](https://github.com/FlorentinDUBOIS/moonpool/pull/721))
+- **moonpool-sim**: Find an assertion site by its full message ([#719](https://github.com/FlorentinDUBOIS/moonpool/pull/719))
+- **moonpool-sim**: A typed fault history for workloads ([#716](https://github.com/FlorentinDUBOIS/moonpool/pull/716))
+- **moonpool-sim**: A fault census in every report ([#715](https://github.com/FlorentinDUBOIS/moonpool/pull/715))
+- **moonpool-sim**: A failing seed tells its fault story ([#714](https://github.com/FlorentinDUBOIS/moonpool/pull/714))
+- **moonpool-sim**: Partial partitions, a bridge node and random cut pairs ([#712](https://github.com/FlorentinDUBOIS/moonpool/pull/712))
+- **moonpool-sim**: Process pauses, a process that freezes and wakes up late ([#711](https://github.com/FlorentinDUBOIS/moonpool/pull/711))
+- **moonpool-sim**: An attrition interval knob, and strikes during recovery ([#710](https://github.com/FlorentinDUBOIS/moonpool/pull/710))
+- **moonpool-sim**: Long partitions on a share of seeds, and builder hooks to tune sampled chaos ([#709](https://github.com/FlorentinDUBOIS/moonpool/pull/709))
+- **moonpool-sim**: A shard can say it repairs no damage ([#665](https://github.com/FlorentinDUBOIS/moonpool/pull/665))
+- **moonpool-sim**: Claim a file for a family of shards ([#662](https://github.com/FlorentinDUBOIS/moonpool/pull/662))
+- **moonpool-sim**: One file may be claimed for several shards ([#661](https://github.com/FlorentinDUBOIS/moonpool/pull/661))
+- **moonpool-sim**: Helical damage test ([#640](https://github.com/FlorentinDUBOIS/moonpool/pull/640)) ([#649](https://github.com/FlorentinDUBOIS/moonpool/pull/649))
+- **moonpool-journal**: Declare each put as a record ([#639](https://github.com/FlorentinDUBOIS/moonpool/pull/639)) ([#648](https://github.com/FlorentinDUBOIS/moonpool/pull/648))
+- **moonpool-sim**: Record! keys on the bytes, priced per record ([#638](https://github.com/FlorentinDUBOIS/moonpool/pull/638)) ([#647](https://github.com/FlorentinDUBOIS/moonpool/pull/647))
+- **moonpool-sim**: The fault engine checks the run and reports each shard (step 6 of #627) ([#644](https://github.com/FlorentinDUBOIS/moonpool/pull/644))
+- **moonpool-sim**: Attrition chooses its faults from what the rule allows (step 5 of #627) ([#643](https://github.com/FlorentinDUBOIS/moonpool/pull/643))
+- **moonpool-sim**: One fault engine judges every reboot, wipe and storage fault (steps 2-4 of #627) ([#641](https://github.com/FlorentinDUBOIS/moonpool/pull/641))
+- **moonpool-sim**: The fault engine as a pure part, tested against an oracle (step 1 of #627) ([#635](https://github.com/FlorentinDUBOIS/moonpool/pull/635))
+- **moonpool-sim**: Exempt paths from every storage fault family ([#626](https://github.com/FlorentinDUBOIS/moonpool/pull/626))
+- **moonpool-sim**: Read EIO and write EIO are separate fault families ([#619](https://github.com/FlorentinDUBOIS/moonpool/pull/619))
+- **moonpool-buggify**: A declarer can withdraw its shard view ([#617](https://github.com/FlorentinDUBOIS/moonpool/pull/617))
+
+### 🐛 Bug Fixes
+
+- **moonpool-sim,moonpool-buggify,moonpool-journal**: Garbage where a file grew has a price ([#865](https://github.com/FlorentinDUBOIS/moonpool/pull/865))
+- **moonpool-sim**: Damage in the empty part of a cut record costs that record only ([#861](https://github.com/FlorentinDUBOIS/moonpool/pull/861))
+- **moonpool-sim**: A store of a family keeps its owner when its shards end ([#859](https://github.com/FlorentinDUBOIS/moonpool/pull/859))
+- **moonpool-sim**: Price three more states of a disk as the store reads them ([#858](https://github.com/FlorentinDUBOIS/moonpool/pull/858))
+- **moonpool-sim,moonpool-journal**: A store given up ends the cost of its lost names ([#856](https://github.com/FlorentinDUBOIS/moonpool/pull/856))
+- **moonpool-sim**: A corrupt write strikes only the sectors it damaged ([#854](https://github.com/FlorentinDUBOIS/moonpool/pull/854))
+- **moonpool-sim,moonpool-journal,moonpool-buggify**: A cut entry that the code keeps is damaged ([#845](https://github.com/FlorentinDUBOIS/moonpool/pull/845))
+- **moonpool-sim**: Damage in a file of no store costs every copy on the machine ([#844](https://github.com/FlorentinDUBOIS/moonpool/pull/844))
+- **moonpool-sim**: What a misdirected read cost ends with the boot that read it ([#841](https://github.com/FlorentinDUBOIS/moonpool/pull/841))
+- **moonpool-sim**: A disk error is priced on copies that the code can repair ([#840](https://github.com/FlorentinDUBOIS/moonpool/pull/840))
+- **moonpool-sim**: One read of a disk is one change for the fault engine ([#826](https://github.com/FlorentinDUBOIS/moonpool/pull/826))
+- **moonpool-sim**: Damage in a store given up costs no other store ([#834](https://github.com/FlorentinDUBOIS/moonpool/pull/834))
+- **moonpool-explorer,moonpool-sim**: Small faults of the explorer, the assertions and the docs ([#832](https://github.com/FlorentinDUBOIS/moonpool/pull/832))
+- **moonpool-sim**: An empty directory that a crash takes costs no store ([#831](https://github.com/FlorentinDUBOIS/moonpool/pull/831))
+- **moonpool-sim**: The end of a boot pays for a half written record ([#829](https://github.com/FlorentinDUBOIS/moonpool/pull/829))
+- **moonpool-sim**: Eight small faults of the simulator ([#824](https://github.com/FlorentinDUBOIS/moonpool/pull/824))
+- **moonpool-sim**: A lost directory costs the shards of its files ([#823](https://github.com/FlorentinDUBOIS/moonpool/pull/823))
+- **moonpool-rpc**: Eight small faults of the runtime ([#820](https://github.com/FlorentinDUBOIS/moonpool/pull/820))
+- **moonpool-sim**: Price what a crash leaves with no key ([#818](https://github.com/FlorentinDUBOIS/moonpool/pull/818))
+- **moonpool-sim**: Damage in both files of a pair costs the copy ([#815](https://github.com/FlorentinDUBOIS/moonpool/pull/815))
+- **moonpool-sim**: A first record that no shard claims yet has a price ([#812](https://github.com/FlorentinDUBOIS/moonpool/pull/812))
+- **moonpool-sim**: A lost write of the same bytes is no damage ([#810](https://github.com/FlorentinDUBOIS/moonpool/pull/810))
+- **moonpool-sim**: Rot in a build that a crash cut costs only its own shard ([#806](https://github.com/FlorentinDUBOIS/moonpool/pull/806))
+- **moonpool-sim**: A misdirected read marks its records on every machine ([#805](https://github.com/FlorentinDUBOIS/moonpool/pull/805))
+- **moonpool-sim**: A full disk writes short, and a crash undoes any unsynced delete ([#799](https://github.com/FlorentinDUBOIS/moonpool/pull/799))
+- **moonpool-sim**: Damage beside a record that a crash cut costs the copy ([#800](https://github.com/FlorentinDUBOIS/moonpool/pull/800))
+- **moonpool-sim**: The damage mark of rot follows the bytes it changed ([#785](https://github.com/FlorentinDUBOIS/moonpool/pull/785))
+- **moonpool-sim**: A crash pays for the damage past an unsynced truncation ([#789](https://github.com/FlorentinDUBOIS/moonpool/pull/789))
+- **moonpool-journal**: A deletion cut by a crash never leaves a journal that opens ([#787](https://github.com/FlorentinDUBOIS/moonpool/pull/787))
+- **moonpool-journal**: A damaged header copy costs an open no room ([#786](https://github.com/FlorentinDUBOIS/moonpool/pull/786))
+- **moonpool-sim**: A truncation that a crash undoes keeps its damage ([#780](https://github.com/FlorentinDUBOIS/moonpool/pull/780))
+- **moonpool-sim**: The fault engine keeps who lost each copy ([#779](https://github.com/FlorentinDUBOIS/moonpool/pull/779))
+- **moonpool-sim**: A write heals only the damaged bytes it covers ([#778](https://github.com/FlorentinDUBOIS/moonpool/pull/778))
+- **moonpool-sim**: A rewrite torn across the end of a file counts as damage ([#777](https://github.com/FlorentinDUBOIS/moonpool/pull/777))
+- **moonpool-sim**: The step check sees a record that is lost ([#775](https://github.com/FlorentinDUBOIS/moonpool/pull/775))
+- **moonpool-sim**: A change after a decided kill never reaches the disk ([#757](https://github.com/FlorentinDUBOIS/moonpool/pull/757))
+- **moonpool-sim**: A paid crash covers no rule that a later declaration raised ([#752](https://github.com/FlorentinDUBOIS/moonpool/pull/752))
+- **moonpool-sim**: A guard pays for every record, and a lost entry keeps its owners ([#747](https://github.com/FlorentinDUBOIS/moonpool/pull/747))
+- **moonpool-sim**: A close, a reset and a connect take the latency of the link ([#749](https://github.com/FlorentinDUBOIS/moonpool/pull/749))
+- **moonpool-sim**: A ruined copy stays ruined under a failed disk ([#748](https://github.com/FlorentinDUBOIS/moonpool/pull/748))
+- **moonpool-sim**: An outage downs a process in its grace period, and chaos ends on time ([#737](https://github.com/FlorentinDUBOIS/moonpool/pull/737))
+- **moonpool-sim**: A sync covers only what completed before it was issued ([#729](https://github.com/FlorentinDUBOIS/moonpool/pull/729))
+- **moonpool-sim**: A close and a reset in one poll do not abort the run ([#728](https://github.com/FlorentinDUBOIS/moonpool/pull/728))
+- **moonpool-sim**: An outage victim whose crash is refused still goes down ([#707](https://github.com/FlorentinDUBOIS/moonpool/pull/707))
+- **moonpool-sim**: Judge a full disk like a failed write ([#690](https://github.com/FlorentinDUBOIS/moonpool/pull/690))
+- **moonpool-sim**: A clean down copy counts for damage that heals ([#689](https://github.com/FlorentinDUBOIS/moonpool/pull/689))
+- **moonpool-sim**: Close the three declaration gaps of the shard book ([#685](https://github.com/FlorentinDUBOIS/moonpool/pull/685))
+- **moonpool-sim**: Close three excuse and price holes of #679 ([#683](https://github.com/FlorentinDUBOIS/moonpool/pull/683))
+- **moonpool-sim**: Price a torn write old or new per sector ([#681](https://github.com/FlorentinDUBOIS/moonpool/pull/681))
+- **moonpool-sim**: Judge a disk error that makes the code crash itself ([#679](https://github.com/FlorentinDUBOIS/moonpool/pull/679))
+- **moonpool-sim**: A misdirected read costs a store that repairs nothing its copy ([#671](https://github.com/FlorentinDUBOIS/moonpool/pull/671))
+- **moonpool-sim**: A listed copy with no key of a keyed shard is empty ([#664](https://github.com/FlorentinDUBOIS/moonpool/pull/664))
+- **moonpool-sim**: A crash ends the boot after it judges its losses ([#660](https://github.com/FlorentinDUBOIS/moonpool/pull/660))
+- **moonpool-sim**: Damage in a claimed directory costs only the claiming shard ([#659](https://github.com/FlorentinDUBOIS/moonpool/pull/659))
+- **moonpool-sim**: A copy with nothing to rebuild from does not count as one that heals ([#657](https://github.com/FlorentinDUBOIS/moonpool/pull/657))
+- **moonpool-sim**: A declaration cancels a wipe that would land on a needed copy ([#656](https://github.com/FlorentinDUBOIS/moonpool/pull/656))
+- **moonpool-sim**: Nightly helix reds and journal job timeout ([#654](https://github.com/FlorentinDUBOIS/moonpool/pull/654))
+- **moonpool-sim**: A crash keeps a write of the bytes a sector held ([#653](https://github.com/FlorentinDUBOIS/moonpool/pull/653))
+- Moonpool fixes for paros's fault engine and record! adoption ([#652](https://github.com/FlorentinDUBOIS/moonpool/pull/652))
+- **moonpool-sim**: Only an added machine holds a whole copy again ([#650](https://github.com/FlorentinDUBOIS/moonpool/pull/650))
+- **moonpool-sim**: A latent read error costs its whole 4 KiB page ([#625](https://github.com/FlorentinDUBOIS/moonpool/pull/625))
+- **moonpool-sim**: A disk that gets faster drains its queue at the new speed ([#620](https://github.com/FlorentinDUBOIS/moonpool/pull/620))
+- **moonpool-sim**: A read EIO is a latent sector error that stays ([#618](https://github.com/FlorentinDUBOIS/moonpool/pull/618))
+- **moonpool-sim**: Only the declarer of a move aborts it; shard! by = key ([#613](https://github.com/FlorentinDUBOIS/moonpool/pull/613))
+- **moonpool-sim**: A kill that leaves the disk alone ends the boot's in-flight I/O ([#612](https://github.com/FlorentinDUBOIS/moonpool/pull/612))
+
+### 📚 Documentation
+
+- **moonpool-sim**: Chaos::Network off means no network fault ([#717](https://github.com/FlorentinDUBOIS/moonpool/pull/717))
+
+### ⚡ Performance
+
+- **moonpool-sim**: The fault engine reads a disk again only when it changed ([#867](https://github.com/FlorentinDUBOIS/moonpool/pull/867))
+- **moonpool-sim**: The fault engine reads a disk several times faster ([#851](https://github.com/FlorentinDUBOIS/moonpool/pull/851))
+- **moonpool-sim**: Skip the crash reads of a disk that a crash leaves as it is ([#807](https://github.com/FlorentinDUBOIS/moonpool/pull/807))
+- **moonpool-sim**: A read of the shards copies only what it returns ([#745](https://github.com/FlorentinDUBOIS/moonpool/pull/745))
+- **moonpool-sim**: One answer of the rule reads each disk once ([#750](https://github.com/FlorentinDUBOIS/moonpool/pull/750))
+- **moonpool-sim**: Price a refused range by halves ([#743](https://github.com/FlorentinDUBOIS/moonpool/pull/743))
+
+### 🚜 Refactor
+
+- Delete the published layout ([#637](https://github.com/FlorentinDUBOIS/moonpool/pull/637)) ([#646](https://github.com/FlorentinDUBOIS/moonpool/pull/646))
+- **moonpool-sim**: Delete the storage eligibility mask (step 7) ([#645](https://github.com/FlorentinDUBOIS/moonpool/pull/645))
+
+### 🧪 Testing
+
+- **moonpool-sim-examples**: Moves and rules in the engine self-test ([#811](https://github.com/FlorentinDUBOIS/moonpool/pull/811))
+
+### 📦 Other
+
+- Declare the minimum Rust version, 1.98 ([#794](https://github.com/FlorentinDUBOIS/moonpool/pull/794))
+- A store cannot read around a sector it cannot read ([#670](https://github.com/FlorentinDUBOIS/moonpool/pull/670))
+- A rebooting copy does not count, and a reverted writeback keeps its keys ([#669](https://github.com/FlorentinDUBOIS/moonpool/pull/669))
+- A misdirected write past the end still moves the end ([#668](https://github.com/FlorentinDUBOIS/moonpool/pull/668))
+- Sim, journal: a store of claimed copies names what it must read ([#667](https://github.com/FlorentinDUBOIS/moonpool/pull/667))
+- A store that repairs nothing loses its copy only when ruined ([#666](https://github.com/FlorentinDUBOIS/moonpool/pull/666))
+
+
 ## [0.9.0] - 2026-12-08
 
 ### 🚀 Features

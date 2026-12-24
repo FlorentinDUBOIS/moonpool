@@ -5,6 +5,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.0] - 2026-12-24
+
+### 🚀 Features
+
+- **moonpool-sim**: Wall-clock skew and steps under Chaos::Clocks ([#721](https://github.com/FlorentinDUBOIS/moonpool/pull/721))
+
+### 🐛 Bug Fixes
+
+- **moonpool-explorer,moonpool-sim**: Small faults of the explorer, the assertions and the docs ([#832](https://github.com/FlorentinDUBOIS/moonpool/pull/832))
+- **moonpool-sim**: Eight small faults of the simulator ([#824](https://github.com/FlorentinDUBOIS/moonpool/pull/824))
+- **moonpool-core**: The compio provider drops no connection and no ready result ([#819](https://github.com/FlorentinDUBOIS/moonpool/pull/819))
+
+### 🚜 Refactor
+
+- Delete the published layout ([#637](https://github.com/FlorentinDUBOIS/moonpool/pull/637)) ([#646](https://github.com/FlorentinDUBOIS/moonpool/pull/646))
+
+### 📦 Other
+
+- Declare the minimum Rust version, 1.98 ([#794](https://github.com/FlorentinDUBOIS/moonpool/pull/794))
+
+
 ## [0.9.0] - 2026-12-08
 
 ### 🚀 Features
