@@ -20,6 +20,7 @@ and no `Sim*` variants of shipped types. This is FoundationDB's rule.
 | `StorageProvider` | Real filesystem, direct I/O | Simulated disk with faults | `open`, `rename`, `sync_dir`, positioned I/O |
 | `SystemProvider` | `getrusage`, `/proc` | Simulated CPU and disk counters | Cumulative CPU and disk busyness |
 | `UnixSocketProvider` (outside the bundle) | Real Unix sockets | Simulated ones, with their files on the simulated disk | `bind_unix`, `connect_unix`, `pair_unix` |
+| `StreamReadiness` (on the TCP and Unix streams) | The readiness that Tokio has from the kernel | The buffers and the faults of the simulated stream | `poll_read_ready`, `poll_write_ready` |
 | `Resolver` (outside the bundle) | OS lookup | Scripted table | `host:port` to addresses |
 
 `Providers` bundles the six provider types into one type parameter.
